@@ -113,3 +113,15 @@
   footer { gap: 10px 16px; padding-bottom: max(24px, env(safe-area-inset-bottom)); }
   dialog { padding: 20px 16px max(24px, env(safe-area-inset-bottom)); }
 }
+
+@media (max-width: 680px) {
+  .boxbanner > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 65%;
+  }
+}
