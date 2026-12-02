@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#3e1925">
+    <title>Monte sua caixa · Malaquias Brownies</title>
+    <link rel="icon" href="imagens/logo.webp">
+    <link rel="stylesheet" href="estilo.css">
+    <script defer src="loja.js"></script>
+  </head>
+  <body>
+    <a href="#principal" class="skip">Ir ao conteúdo</a>
+    <div class="topline">Angra dos Reis, RJ <span>✦</span> Delivery do Pontal até a Verolme</div>
+    <header>
+      <div class="navwrap">
+        <a class="brand" href="index.html"><img class="" src="imagens/logo.webp" alt=""><span>Malaquias<small>BROWNIES</small></span></a>
+        <nav aria-label="Navegação principal">
+          <a href="cardapio.html" >Cardápio</a>
+          <a href="caixinha.html" aria-current="page">Monte sua caixa</a>
+          <a href="encomendas.html" >Encomendas</a>
+          <a href="sobre.html" >A Malaquias</a>
+          <a href="pontos.html" >Onde encontrar</a>
+        </nav>
+        <button class="bag" id="openCart">Minha sacola <b id="count">0</b></button>
+      </div>
+    </header>
+    <main id="principal">
+      <section class="wrap section split">
+        <div class="builder-photo">
+          <img class="" src="imagens/caixa.webp" alt="Mini brownies da Malaquias com laços cor-de-rosa">
+          <h1>Monte sua<br><em>caixinha.</em></h1>
+        </div>
+        <div class="paper">
+          <h2>Escolha sua combinação</h2>
+          <p>Simule uma caixa de mini brownies e consulte o orçamento pelo WhatsApp.</p>
+          <form id="boxForm">
+            <label>Tamanho da caixa<select id="capacity">
+                <option value="4">4 mini brownies</option>
+                <option value="6">6 mini brownies</option>
+                <option value="9">9 mini brownies</option>
+              </select></label>
+            <div id="flavors"></div>
+            <p id="boxProgress" role="status"></p>
+            <label>Recado para presente (opcional)<textarea id="note" maxlength="300"></textarea></label>
+            <button class="btn" id="boxSend" disabled>Consultar esta caixa ↗</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">Malaquias</a>
+      <small>Angra dos Reis · Fotos reais e ilustrativas · Cardápio demonstrativo</small>
+      <a href="https://wa.me/5524999970178">WhatsApp ↗</a>
+      <a href="https://www.instagram.com/brownies.malaquias/">Instagram ↗</a>
+    </footer>
+    <dialog id="cart" aria-labelledby="cartTitle">
+      <button class="close" id="closeCart" aria-label="Fechar sacola">×</button>
+      <h2 id="cartTitle">Sua sacola</h2>
+      <div id="lines"></div>
+      <form id="checkout" hidden>
+        <p id="total"></p>
+        <small>Subtotal ilustrativo. Entrega e disponibilidade a confirmar.</small>
+        <label>Bairro de entrega<input id="delivery" required></label>
+        <label>Observações<textarea id="obs" rows="2"></textarea></label>
+        <button class="btn">Revisar no WhatsApp ↗</button>
+      </form>
+    </dialog>
+    <span class="sr" role="status" id="status"></span>
+  </body>
+</html>

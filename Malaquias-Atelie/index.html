@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#3e1925">
+    <title>Malaquias Brownies</title>
+    <link rel="icon" href="imagens/logo.webp">
+    <link rel="stylesheet" href="estilo.css">
+    <script defer src="loja.js"></script>
+  </head>
+  <body>
+    <a href="#principal" class="skip">Ir ao conteúdo</a>
+    <div class="topline">Angra dos Reis, RJ <span>✦</span> Delivery do Pontal até a Verolme</div>
+    <header>
+      <div class="navwrap">
+        <a class="brand" href="index.html"><img class="" src="imagens/logo.webp" alt=""><span>Malaquias<small>BROWNIES</small></span></a>
+        <nav aria-label="Navegação principal">
+          <a href="cardapio.html" >Cardápio</a>
+          <a href="caixinha.html" >Monte sua caixa</a>
+          <a href="encomendas.html" >Encomendas</a>
+          <a href="sobre.html" >A Malaquias</a>
+          <a href="pontos.html" >Onde encontrar</a>
+        </nav>
+        <button class="bag" id="openCart">Minha sacola <b id="count">0</b></button>
+      </div>
+    </header>
+    <main id="principal">
+      <section class="hero">
+        <div class="hero-copy">
+          <img class="seal" src="imagens/logo-atelie.webp" alt="Malaquias Brownies">
+          <h1>Peça seu<br><em>brownie.</em></h1>
+          <a class="btn" href="cardapio.html">Explorar o cardápio <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="hero-photo">
+          <img class="cover" src="imagens/vitrine-real.webp" alt="Brownies com coberturas variadas diante da placa da Malaquias">
+          <figcaption id="caption">Brownies da Malaquias</figcaption>
+          <div class="arrows">
+            <button id="prev" aria-label="Foto anterior">←</button>
+            <button id="next" aria-label="Próxima foto">→</button>
+          </div>
+        </figure>
+      </section>
+      <div class="ribbon">
+        <span class="sr">Mini brownies, brigadeiros, bolos e copos da felicidade.</span>
+        <div class="ribbon-track" aria-hidden="true">
+          <div class="ribbon-group">
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+          </div>
+          <div class="ribbon-group">
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+            <span class="ribbon-unit">Mini brownies <i>✳</i> Brigadeiros <i>✳</i> Bolos <i>✳</i> Copos da felicidade <i>✳</i></span>
+          </div>
+        </div>
+      </div>
+      <section class="wrap section reveal">
+        <div class="section-head">
+          <h2>Por onde <em>começar?</em></h2>
+          <a href="cardapio.html">Cardápio completo →</a>
+        </div>
+        <div id="featured" class="cards"></div>
+      </section>
+      <section class="boxbanner reveal">
+        <img class="" src="imagens/caixa.webp" alt="Mini brownies embalados com laços cor-de-rosa">
+        <div>
+          <h2>Uma caixa,<br><em>do seu jeito.</em></h2>
+          <p>Combine os sabores e deixe um recado para quem vai receber.</p>
+          <a class="btn" href="caixinha.html">Montar minha caixa <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+      <section class="wrap section duo reveal">
+        <div>
+          <h2>Festa à vista?</h2>
+          <p>Escolha o doce, a quantidade e a data para consultar a equipe.</p>
+          <a class="btn" href="encomendas.html">Consultar encomenda <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <h2>Doce por perto.</h2>
+          <p>Conheça os pontos de venda parceiros em Angra dos Reis.</p>
+          <a class="btn" href="pontos.html">Procurar um parceiro <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">Malaquias</a>
+      <small>Angra dos Reis · Fotos reais e ilustrativas · Cardápio demonstrativo</small>
+      <a href="https://wa.me/5524999970178">WhatsApp ↗</a>
+      <a href="https://www.instagram.com/brownies.malaquias/">Instagram ↗</a>
+    </footer>
+    <dialog id="cart" aria-labelledby="cartTitle">
+      <button class="close" id="closeCart" aria-label="Fechar sacola">×</button>
+      <h2 id="cartTitle">Sua sacola</h2>
+      <div id="lines"></div>
+      <form id="checkout" hidden>
+        <p id="total"></p>
+        <small>Subtotal ilustrativo. Entrega e disponibilidade a confirmar.</small>
+        <label>Bairro de entrega<input id="delivery" required></label>
+        <label>Observações<textarea id="obs" rows="2"></textarea></label>
+        <button class="btn">Revisar no WhatsApp ↗</button>
+      </form>
+    </dialog>
+    <span class="sr" role="status" id="status"></span>
+  </body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#3e1925">
+    <title>Onde encontrar · Malaquias Brownies</title>
+    <link rel="icon" href="imagens/logo.webp">
+    <link rel="stylesheet" href="estilo.css">
+    <script defer src="loja.js"></script>
+    <script defer src="parceiros.js"></script>
+    <script defer src="pontos.js"></script>
+  </head>
+  <body>
+    <a href="#principal" class="skip">Ir ao conteúdo</a>
+    <div class="topline">Angra dos Reis, RJ <span>✦</span> Delivery do Pontal até a Verolme</div>
+    <header>
+      <div class="navwrap">
+        <a class="brand" href="index.html"><img class="" src="imagens/logo.webp" alt=""><span>Malaquias<small>BROWNIES</small></span></a>
+        <nav aria-label="Navegação principal">
+          <a href="cardapio.html" >Cardápio</a>
+          <a href="caixinha.html" >Monte sua caixa</a>
+          <a href="encomendas.html" >Encomendas</a>
+          <a href="sobre.html" >A Malaquias</a>
+          <a href="pontos.html" aria-current="page">Onde encontrar</a>
+        </nav>
+        <button class="bag" id="openCart">Minha sacola <b id="count">0</b></button>
+      </div>
+    </header>
+    <main id="principal">
+      <section class="wrap section split">
+        <div class="local">
+          <strong>50<span>+</span></strong>
+          <h1>Pontos de<br><em>venda.</em></h1>
+          <p>Parceiros da Malaquias em Angra dos Reis.</p>
+        </div>
+        <div class="paper">
+          <h2>Encontre um parceiro</h2>
+          <div id="filters">
+            <label>Nome ou endereço<input type="search" id="busca"></label>
+            <label>Bairro<select id="bairro">
+                <option value="">Todos os bairros</option>
+              </select></label>
+          </div>
+          <p id="resultado" role="status"></p>
+          <ul id="parceiros"></ul>
+          <a class="btn" href="https://wa.me/5524999970178?text=Oi%21%20Qual%20o%20ponto%20de%20venda%20mais%20pr%C3%B3ximo%20do%20meu%20bairro%3F">Consultar a loja ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">Malaquias</a>
+      <small>Angra dos Reis · Fotos reais e ilustrativas · Cardápio demonstrativo</small>
+      <a href="https://wa.me/5524999970178">WhatsApp ↗</a>
+      <a href="https://www.instagram.com/brownies.malaquias/">Instagram ↗</a>
+    </footer>
+    <dialog id="cart" aria-labelledby="cartTitle">
+      <button class="close" id="closeCart" aria-label="Fechar sacola">×</button>
+      <h2 id="cartTitle">Sua sacola</h2>
+      <div id="lines"></div>
+      <form id="checkout" hidden>
+        <p id="total"></p>
+        <small>Subtotal ilustrativo. Entrega e disponibilidade a confirmar.</small>
+        <label>Bairro de entrega<input id="delivery" required></label>
+        <label>Observações<textarea id="obs" rows="2"></textarea></label>
+        <button class="btn">Revisar no WhatsApp ↗</button>
+      </form>
+    </dialog>
+    <span class="sr" role="status" id="status"></span>
+  </body>
+</html>
