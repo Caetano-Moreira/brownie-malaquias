@@ -4,10 +4,12 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#3e1925">
-    <title>Malaquias Brownies</title>
+    <title>Início · Malaquias Brownies</title>
     <link rel="icon" href="imagens/logo.webp">
     <link rel="stylesheet" href="estilo.css">
     <script defer src="loja.js"></script>
+    <link rel="stylesheet" href="mobile.css">
+    <script defer src="mobile.js"></script>
   </head>
   <body>
     <a href="#principal" class="skip">Ir ao conteúdo</a>
@@ -15,7 +17,8 @@
     <header>
       <div class="navwrap">
         <a class="brand" href="index.html"><img class="" src="imagens/logo.webp" alt=""><span>Malaquias<small>BROWNIES</small></span></a>
-        <nav aria-label="Navegação principal">
+        <button class="menu-toggle" aria-controls="menu-loja" aria-expanded="false" type="button">☰ Menu</button>
+        <nav id="menu-loja" aria-label="Navegação principal">
           <a href="cardapio.html" >Cardápio</a>
           <a href="caixinha.html" >Monte sua caixa</a>
           <a href="encomendas.html" >Encomendas</a>

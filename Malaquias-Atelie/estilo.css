@@ -753,8 +753,10 @@ body:has(dialog[open]) {
   object-position:center 64%;
 }
 
-/* Aplica às três fotos da vitrine da página inicial */
-.hero-photo img {
-  transform: scale(0.8);
-  transition: transform 0.35s ease;
+/* Zoom da vitrine no desktop */
+@media (min-width: 681px) {
+  .hero-photo img {
+    transform: scale(0.8);
+    transition: transform 0.35s ease;
+  }
 }
