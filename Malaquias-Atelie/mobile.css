@@ -292,3 +292,52 @@
   }
 
 }
+
+/* CAPA HORIZONTAL NO CELULAR */
+@media (max-width: 680px) {
+
+  .hero {
+    display: grid;
+    grid-template-columns: 40% 56%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 5%;
+    gap: 4%;
+    min-height: auto;
+  }
+
+  .hero .hero-photo {
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    margin: 0;
+  }
+
+  .hero .hero-photo img.cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    transform: none;
+    border-radius: 14px;
+    border: 2px solid #fff;
+    outline: 3px solid #fff;
+    outline-offset: 5px;
+  }
+
+  .hero .hero-copy .seal {
+    width: 80px;
+  }
+
+  .hero .hero-copy .btn {
+    font-size: 11px;
+    padding: 10px 8px;
+    max-width: 100%;
+  }
+
+  .hero .hero-copy h1 em {
+    font-size: 5.5vw;
+  }
+
+}
